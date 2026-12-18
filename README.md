@@ -3,7 +3,7 @@
 Arellano University · Web-based inventory, borrowing and equipment-care system for the Science and TLE laboratories.
 A real backend (Node.js + Express), a **SQLite** database, role-based access, and every workflow from the SRS (v1.1).
 
-> **Platform status.** This README covers **Linux**. A Windows guide is being prepared separately.
+> **Platform status.** This README covers **Linux**. A Windows guide is prepared separately (https://github.com/erthdev/au-lab-windows)
 > The app has been **tested on Ubuntu 24.04**. The other distributions below use the same Node.js app and a
 > database driver with prebuilt Linux binaries, so they are expected to work, but the per-distro commands have
 > not been run on each one. If a step fails on your distro, see [Troubleshooting](#troubleshooting).
